@@ -29,9 +29,9 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 🔎:
 
 - WiFi
+- Bluetooth
 - Radio digital DAB/DAB+
 - CarPlay y Android Auto
-- Bluetooth
 - Pantalla multimedia 6,8"
 
 [🛒 Visítala!!!]({{< param buyurl >}})

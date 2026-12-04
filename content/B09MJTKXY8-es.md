@@ -28,8 +28,8 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
-- Tipo de producto: TELÉFONO MÓVIL
 - Apple iPhone 13, 128GB, Azul - Reacondicionados
+- Tipo de producto: TELÉFONO MÓVIL
 - color azul claro
 - Marca: Apple
 
