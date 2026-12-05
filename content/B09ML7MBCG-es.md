@@ -30,8 +30,8 @@ Ahora mismo tienes [{{< param title >}}]({{< param buyurl >}}) en el siguiente e
 
 - Color: Rojo
 - Tipo de producto: CELLULAR PHONE
-- Apple iPhone 13 Mini, 256GB, Rojo - Reacondicionado
 - Tamaño: 256GB
+- Apple iPhone 13 Mini, 256GB, Rojo - Reacondicionado
 
 [🛒 Visítala!!!]({{< param buyurl >}})
 {{<world>}}B09ML7MBCG{{</world>}}
