@@ -28,10 +28,10 @@ En este momento está [{{< param title >}}]({{< param buyurl >}}) en el siguient
 
 🔎:
 
+- El paquete incluye: Cargador de baterías portátil, Cable USB-C to USB-C, Instrucciones.
+- Carga inalámbrica de 7,5 W
 - Capacidad: 5 000 mAh
 - Compatible con tecnología Mag Safe
-- Carga inalámbrica de 7,5 W
-- El paquete incluye: Cargador de baterías portátil, Cable USB-C to USB-C, Instrucciones.
 - Gancho magnético sin estuche o con estuche Mag Safe
 
 [🛒 Aquí!!!]({{< param buyurl >}})
