@@ -28,9 +28,9 @@ Está [{{< param title >}}]({{< param buyurl >}}) en el siguiente enlace!
 
 ℹ️:
 
-- Recomendado para: pisada neutra
 - Empeine de malla técnica
 - Drop del talón a los dedos: 8 mm
+- Recomendado para: pisada neutra
 - Detalles de la marca PUMA
 - Peso de la zapatilla: 230 g (talla 42)
 
