@@ -28,8 +28,8 @@ Tienes [{{< param title >}}]({{< param buyurl >}}) aqui!
 
 🔎:
 
-- Producto de calidad óptima
 - Fácil de utilizar
+- Producto de calidad óptima
 - Diseño moderno
 
 [🛒 Comprar!!!]({{< param buyurl >}})
